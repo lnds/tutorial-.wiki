@@ -1,2 +1,2 @@
 hola 
-[pagina 2](/Pagina-detalle)
+[volver](https://github.com/lnds/tutorial-/wiki)
