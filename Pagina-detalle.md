@@ -1,2 +1,2 @@
 hola 
-[pagina 2](/pagina-detalle)
+[pagina 2](/Pagina-detalle)
